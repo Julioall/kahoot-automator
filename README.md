@@ -1,4 +1,4 @@
-# Kahoot CSV Automator
+# Kahoot Automator
 
 Extensão Chrome Manifest V3 que preenche automaticamente o editor de quizzes do Kahoot usando um arquivo CSV ou Excel.
 

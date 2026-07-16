@@ -436,7 +436,7 @@
 
         sendResponse({ ok: true });
         runImport(message.questions, Boolean(message.overwriteCurrent)).catch((error) => {
-          console.error('[Kahoot CSV Automator]', error);
+          console.error('[Kahoot Automator]', error);
         });
       } catch (error) {
         sendResponse({ ok: false, error: error.message });
