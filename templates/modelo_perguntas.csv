@@ -1,0 +1,4 @@
+pergunta,opcao1,opcao2,opcao3,opcao4,correta
+"Qual linguagem é executada diretamente no navegador?","Python","JavaScript","C#","SQL",2
+"Qual protocolo é usado para acessar páginas web com criptografia?","HTTP","FTP","HTTPS","SMTP",C
+"Qual estrutura repete um bloco enquanto uma condição for verdadeira?","if","while","class","import","while"
