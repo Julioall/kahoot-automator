@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kahoot Automator</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <div class="logo" aria-hidden="true">K</div>
+      <div>
+        <h1>Kahoot Automator</h1>
+        <p>Importação local de perguntas</p>
+      </div>
+    </header>
+
+    <section id="pageStatus" class="status status-neutral" aria-live="polite">
+      Verificando o editor do Kahoot…
+    </section>
+
+    <section class="card">
+      <label class="file-label" for="fileInput">Arquivo CSV ou Excel</label>
+      <input id="fileInput" type="file" accept=".csv,.xlsx,.xls,.xlsm">
+      <p class="hint">Colunas obrigatórias: <strong>pergunta</strong>, <strong>opcao1</strong>, <strong>opcao2</strong>, <strong>opcao3</strong>, <strong>opcao4</strong> e <strong>correta</strong>.</p>
+      <div class="template-links">
+        <a href="templates/modelo_perguntas.csv" download>Modelo CSV</a>
+        <a href="templates/modelo_perguntas.xlsx" download>Modelo Excel</a>
+      </div>
+    </section>
+
+    <section id="fileSummary" class="card hidden">
+      <div class="summary-row">
+        <span>Questões válidas</span>
+        <strong id="questionCount">0</strong>
+      </div>
+      <div id="validationMessage" class="validation"></div>
+      <div class="preview-wrap">
+        <table class="preview-table">
+          <thead>
+            <tr><th>#</th><th>Pergunta</th><th>Correta</th></tr>
+          </thead>
+          <tbody id="previewBody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card compact">
+      <label class="check-row">
+        <input id="overwriteCurrent" type="checkbox" checked>
+        <span>Permitir substituir a primeira pergunta atual</span>
+      </label>
+      <p class="hint">Use um Kahoot novo com apenas uma pergunta. A extensão duplica essa pergunta para criar as demais.</p>
+    </section>
+
+    <button id="startButton" class="primary" type="button" disabled>Iniciar importação</button>
+    <p id="message" class="message" role="alert"></p>
+
+    <footer>
+      <span>v0.1.3</span>
+      <a class="signature" href="https://github.com/Julioall" target="_blank" rel="noopener noreferrer">by Julio</a>
+    </footer>
+  </main>
+
+  <script src="lib/xlsx.full.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
