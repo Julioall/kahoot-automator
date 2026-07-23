@@ -2,12 +2,6 @@
   <img src="./public/logo.png" alt="Logo do KahooTomático" width="900">
 </p>
 
-<h1 align="center">KahooTomático</h1>
-
-<p align="center">
-  Automação para importar perguntas de arquivos CSV ou Excel diretamente no editor de quizzes do Kahoot.
-</p>
-
 ---
 
 ## Sobre o projeto
